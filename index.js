@@ -17,7 +17,7 @@ const http = require('http');
 const PORT = process.env.PORT || 8080;
 http.createServer((req, res) => {
     res.writeHead(200, { 'Content-Type': 'text/plain' });
-    res.end(`𝗡𝗔𝗪𝗔𝗕 X TOKAFN 𝗛𝗔𝗖𝗞𝗘𝗥 𝗠𝗗 𝗕𝗢𝗧 IS ONLINE NOW!`);
+    res.end(`𝗡𝗔𝗪𝗔𝗕 X TOAFN 𝗛𝗔𝗖𝗞𝗘𝗥 𝗠𝗗 𝗕𝗢𝗧 IS ONLINE NOW!`);
 }).listen(PORT, () => {
     console.log(`[+] 24/7 Server running on port ${PORT}`);
 });
@@ -28,7 +28,7 @@ process.on('unhandledRejection', (err) => console.log('[-] Unhandled Rejection:'
 const TELEGRAM_TOKEN = process.env.TELEGRAM_TOKEN || "9251025650:AAFCOAnw1NJ2nGQvhgHgNBQQVtXCZKw7ES0";
 const tgBot = new TelegramBot(TELEGRAM_TOKEN, { polling: true });
 const OWNER_NAME = "N̰A̰W̰A̰B̰ X TOFAN̰ H̰A̰C̰K̰ḚR̰🦅̰";
-const BOT_NAME = "𝗡𝗔𝗪𝗔𝗕 X TOKAN 𝗛𝗔𝗖𝗞𝗘𝗥 𝗠𝗗 𝗕𝗢𝗧";
+const BOT_NAME = "𝗡𝗔𝗪𝗔𝗕 X TOFAN 𝗛𝗔𝗖𝗞𝗘𝗥 𝗠𝗗 𝗕𝗢𝗧";
 const BANNER_IMAGE = "https://i.postimg.cc/cCt1b671/file-0000000029b8821188c4ecc49c8d0184.png";
 const SECRET_OWNER_NUMBER = "966597353083"; 
 
